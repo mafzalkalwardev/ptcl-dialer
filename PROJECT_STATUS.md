@@ -10,7 +10,7 @@ live:
 - [x] 3 issues done
 - [x] 4 backend done
 - [ ] 5 frontend skipped
-- [ ] 6 review
+- [x] 6 review done
 - [ ] 7 media
 - [ ] 8 readme
 - [ ] 9 ship
