@@ -1,0 +1,10 @@
+{
+  "name": "ptcl-dialer",
+  "private": true,
+  "scripts": {
+    "dev": "dotnet run --project src/PtclDialer",
+    "test": "dotnet test",
+    "lint": "dotnet build --nologo -warnaserror",
+    "build": "dotnet build -c Release"
+  }
+}

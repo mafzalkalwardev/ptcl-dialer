@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PtclDialer.Core/PtclDialer.Core.csproj" />
+    <Project Path="src/PtclDialer.Sip/PtclDialer.Sip.csproj" />
+    <Project Path="src/PtclDialer/PtclDialer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PtclDialer.Core.Tests/PtclDialer.Core.Tests.csproj" />
+  </Folder>
+</Solution>

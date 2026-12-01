@@ -1,0 +1,43 @@
+<Window x:Class="PtclDialer.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Line settings"
+        Width="480"
+        SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <StackPanel Margin="18">
+        <CheckBox x:Name="SimulateBox" Content="Simulate line (no gateway)" Margin="0,0,0,14" Checked="IdentityChanged" Unchecked="IdentityChanged"/>
+
+        <TextBlock Text="Gateway address" Foreground="{StaticResource Muted}"/>
+        <TextBox x:Name="HostBox" Margin="0,4,0,10"/>
+
+        <TextBlock Text="Gateway SIP port" Foreground="{StaticResource Muted}"/>
+        <TextBox x:Name="PortBox" Margin="0,4,0,10"/>
+
+        <TextBlock Text="Auth user" Foreground="{StaticResource Muted}"/>
+        <TextBox x:Name="UserBox" Margin="0,4,0,10"/>
+
+        <TextBlock Text="SIP password" Foreground="{StaticResource Muted}"/>
+        <PasswordBox x:Name="PasswordBox" Margin="0,4,0,10"/>
+
+        <TextBlock Text="This PC identity" Foreground="{StaticResource Muted}"/>
+        <TextBox x:Name="IdentityBox" Margin="0,4,0,10" TextChanged="IdentityChanged"/>
+
+        <TextBlock Text="Listen port" Foreground="{StaticResource Muted}"/>
+        <TextBox x:Name="ListenBox" Margin="0,4,0,10" TextChanged="IdentityChanged"/>
+
+        <TextBlock x:Name="ForwardHint" TextWrapping="Wrap" Margin="0,0,0,12" Foreground="{StaticResource Brass}"/>
+
+        <TextBlock Text="Microphone" Foreground="{StaticResource Muted}"/>
+        <ComboBox x:Name="MicBox" Margin="0,4,0,10"/>
+
+        <TextBlock Text="Speaker" Foreground="{StaticResource Muted}"/>
+        <ComboBox x:Name="SpeakerBox" Margin="0,4,0,16"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Cancel" Style="{StaticResource QuietButton}" IsCancel="True"/>
+            <Button Content="Save" Style="{StaticResource CallButton}" IsDefault="True" Click="Save"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
