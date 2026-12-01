@@ -9,7 +9,8 @@
 
 ## Stack
 
-- .NET 10 WPF, SIPSorcery, SIPSorceryMedia.Windows, NAudio, SQLite, xUnit — already in the repo. Phase 4 records the stack-file check.
+- .NET 10, WPF, SIPSorcery, NAudio, SQLite, xUnit — the PRD requires a Windows window and DPAPI. The Node CLI default cannot provide either.
+- `package.json` scripts delegate to `dotnet` so `dev`, `test`, `lint`, and `build` exist.
 
 ## Paid later
 
