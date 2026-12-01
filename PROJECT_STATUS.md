@@ -13,8 +13,8 @@ live:
 - [x] 6 review done
 - [x] 7 media done
 - [x] 8 readme done
-- [ ] 9 ship
-- [ ] 10 closeout
+- [x] 9 ship done
+- [x] 10 closeout done
 
 ## Notes
 
@@ -23,3 +23,5 @@ Windows desktop dialer. Classified `cli` because it is a local program, not a we
 Issues: #1 dial and history, #2 contacts, #3 in-call controls, #4 gateway, #5 real call on the line (human).
 
 Media: logo and workflow image are in `docs/media/`. Screenshots, GIF, favicon, and Open Graph image are skipped because the type is `cli`. The demo video was skipped because the screen capture did not land on the dialer window.
+
+Graphify skipped. `graphify` is not on PATH, and `gsd-tools.cjs graphify build` failed to load its package.
